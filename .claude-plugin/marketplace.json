@@ -1,0 +1,27 @@
+{
+  "name": "native-design",
+  "owner": {
+    "name": "Asplitline"
+  },
+  "metadata": {
+    "description": "原生客户端设计规范合集（iOS 等），给 Claude Code 用"
+  },
+  "plugins": [
+    {
+      "name": "ios-native-design",
+      "source": "./plugins/ios-native-design",
+      "description": "iOS 原生交互与界面规范（依据 Apple HIG），去掉「网页适配移动端」的前端味",
+      "author": {
+        "name": "Asplitline"
+      },
+      "keywords": [
+        "ios",
+        "hig",
+        "native",
+        "design",
+        "ui"
+      ],
+      "category": "design"
+    }
+  ]
+}

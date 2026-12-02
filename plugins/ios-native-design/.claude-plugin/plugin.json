@@ -1,0 +1,18 @@
+{
+  "name": "ios-native-design",
+  "description": "iOS 原生交互与界面规范（依据 Apple HIG），去掉「网页适配移动端」的前端味",
+  "author": {
+    "name": "Asplitline"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "hig",
+    "native",
+    "design",
+    "ui"
+  ],
+  "skills": [
+    "./skills/ios-native-design"
+  ]
+}
