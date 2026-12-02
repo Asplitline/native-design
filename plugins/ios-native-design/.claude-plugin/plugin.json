@@ -1,5 +1,6 @@
 {
   "name": "ios-native-design",
+  "version": "0.2.0",
   "description": "iOS 原生交互与界面规范（依据 Apple HIG），去掉「网页适配移动端」的前端味",
   "author": {
     "name": "Asplitline"
